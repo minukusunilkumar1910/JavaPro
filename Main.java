@@ -1906,12 +1906,5 @@ class Main {
         }
    }
 
-   // static boolean armstrong(int n) {
-   //    if (n == ArmStrong(n)) {
-   //       return true;
-   //    }
-   //    return false;
-   // }
+
 }
-
-

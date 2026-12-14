@@ -67,6 +67,35 @@ public class BinaryTrees {
       }
    }
 
+   public static List<Integer> inorderTraversel(Node root) {
+      List<Integer> li = new ArrayList<>();
+
+      if (root == null) {
+         return li;
+      }
+
+      Stack<Node> st = new Stack<>();
+      Node node = root;
+
+      while (true) {
+         if(node != null)
+         {
+            st.push(node);
+            node = node.left;
+         }
+         else{
+            if(st.isEmpty())
+            {
+               break;
+            }
+            node = st.pop();
+            li.add(node.data);
+            node = node.right;
+         }
+      }
+      return li;
+   }
+
    public static void main(String[] args) {
       // int[] nodes = {1,2,4,-1,-1,5,-1,-1,3,-1,6,-1,-1};
 
@@ -76,7 +105,9 @@ public class BinaryTrees {
 
       Scanner sc = new Scanner(System.in);
       populate(sc);
-      preorder(root);
+      // preorder(root);
+      List<Integer> res = inorderTraversel(root);
+      System.out.println(res);
 
    }
 
