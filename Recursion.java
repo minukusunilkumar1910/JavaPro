@@ -1,4 +1,4 @@
-import java.util.ArrayList;
+ import java.util.ArrayList;
 
 public class Recursion {
    public static void main(String[] args) {
@@ -90,7 +90,6 @@ public class Recursion {
       PrintSt_to_End(n, m - 1);
       System.out.print(m + " ");
    }
-
    public static void SumOfN(int n, int sum) {
       if (n == 0) {
          System.out.println(sum);
@@ -704,3 +703,4 @@ public class Recursion {
         return isPrime(n, i + 1);
     }
 }
+
